@@ -4,7 +4,7 @@
 
 ## Ссылки
 
-- **Демо:** _URL появится после публикации на Render_
+- **Демо:** https://pravo-agent.onrender.com/
 - **Репозиторий:** https://github.com/0410-Cheremnov/PravoAgent
 
 ## Стек
