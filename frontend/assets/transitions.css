@@ -1,0 +1,42 @@
+/* Shared page enter/leave transitions */
+body.page-shell{
+  opacity:0;
+  transform:translateY(6px);
+  transition:opacity .18s ease, transform .2s cubic-bezier(.22,1,.36,1);
+}
+body.page-shell.page-ready{
+  opacity:1;
+  transform:translateY(0);
+}
+body.page-shell.page-leave{
+  opacity:0;
+  transform:translateY(-4px);
+  pointer-events:none;
+  transition:opacity .12s ease, transform .14s ease;
+}
+body.page-shell .page-rise{
+  opacity:0;
+  transform:translateY(10px) scale(.99);
+  transition:opacity .2s ease .02s, transform .22s cubic-bezier(.22,1,.36,1) .02s;
+}
+body.page-shell.page-ready .page-rise{
+  opacity:1;
+  transform:translateY(0) scale(1);
+}
+body.page-shell.page-leave .page-rise{
+  opacity:0;
+  transform:translateY(-6px) scale(.995);
+  transition:opacity .1s ease, transform .12s ease;
+}
+@media (prefers-reduced-motion:reduce){
+  body.page-shell,
+  body.page-shell.page-ready,
+  body.page-shell.page-leave,
+  body.page-shell .page-rise,
+  body.page-shell.page-ready .page-rise,
+  body.page-shell.page-leave .page-rise{
+    opacity:1;
+    transform:none;
+    transition:none;
+  }
+}
